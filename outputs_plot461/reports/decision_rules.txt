@@ -1,0 +1,7 @@
+|--- inclination <= 14.97
+|   |--- class: 0
+|--- inclination >  14.97
+|   |--- inclination <= 29.12
+|   |   |--- class: 2
+|   |--- inclination >  29.12
+|   |   |--- class: 2
